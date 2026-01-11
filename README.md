@@ -24,5 +24,5 @@ APIs ENDPOINTS
 * PUT -> /students/{id}
 * DELETE -> /students/{id}
 * PATCH -> /students/{id}
-* 
+ 
     
